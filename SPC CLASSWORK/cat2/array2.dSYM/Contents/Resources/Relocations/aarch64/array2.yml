@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/bhoomi/cat2/array2'
+relocations:     []
+...
